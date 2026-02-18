@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <defs>
+    <linearGradient id="g1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e40af"/>
+      <stop offset="100%" stop-color="#2563eb"/>
+    </linearGradient>
+    <linearGradient id="g2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#60a5fa"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(60,60)">
+    <path d="M0,-45 C18,-45 38,-25 38,-8 C38,5 28,15 15,10 C5,6 -5,-10 0,-45Z" fill="url(#g1)" transform="rotate(0)"/>
+    <path d="M0,-45 C18,-45 38,-25 38,-8 C38,5 28,15 15,10 C5,6 -5,-10 0,-45Z" fill="url(#g2)" transform="rotate(51.4)"/>
+    <path d="M0,-45 C18,-45 38,-25 38,-8 C38,5 28,15 15,10 C5,6 -5,-10 0,-45Z" fill="url(#g1)" transform="rotate(102.8)"/>
+    <path d="M0,-45 C18,-45 38,-25 38,-8 C38,5 28,15 15,10 C5,6 -5,-10 0,-45Z" fill="url(#g2)" transform="rotate(154.3)"/>
+    <path d="M0,-45 C18,-45 38,-25 38,-8 C38,5 28,15 15,10 C5,6 -5,-10 0,-45Z" fill="url(#g1)" transform="rotate(205.7)"/>
+    <path d="M0,-45 C18,-45 38,-25 38,-8 C38,5 28,15 15,10 C5,6 -5,-10 0,-45Z" fill="url(#g2)" transform="rotate(257.1)"/>
+    <path d="M0,-45 C18,-45 38,-25 38,-8 C38,5 28,15 15,10 C5,6 -5,-10 0,-45Z" fill="url(#g1)" transform="rotate(308.6)"/>
+  </g>
+</svg>
